@@ -1,0 +1,7 @@
+../Core/Src/stm32f4xx_hal_msp.c:63:6:HAL_MspInit	16	static
+../Core/Src/stm32f4xx_hal_msp.c:86:6:HAL_RTC_MspInit	32	static
+../Core/Src/stm32f4xx_hal_msp.c:120:6:HAL_RTC_MspDeInit	16	static
+../Core/Src/stm32f4xx_hal_msp.c:142:6:HAL_SD_MspInit	48	static
+../Core/Src/stm32f4xx_hal_msp.c:192:6:HAL_SD_MspDeInit	16	static
+../Core/Src/stm32f4xx_hal_msp.c:228:6:HAL_TIM_Base_MspInit	24	static
+../Core/Src/stm32f4xx_hal_msp.c:251:6:HAL_TIM_Base_MspDeInit	16	static

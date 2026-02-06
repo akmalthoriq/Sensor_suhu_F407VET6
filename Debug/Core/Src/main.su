@@ -1,0 +1,16 @@
+../Core/Src/main.c:87:5:main	136	static
+../Core/Src/main.c:184:6:SystemClock_Config	88	static
+../Core/Src/main.c:231:13:MX_RTC_Init	32	static
+../Core/Src/main.c:311:13:MX_SDIO_SD_Init	4	static
+../Core/Src/main.c:339:13:MX_TIM1_Init	32	static
+../Core/Src/main.c:385:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:416:6:delay_us	16	static
+../Core/Src/main.c:422:6:Set_Pin_Output	40	static
+../Core/Src/main.c:432:9:DS18B20_Start_Multi	24	static
+../Core/Src/main.c:444:6:DS18B20_Write_Multi	24	static
+../Core/Src/main.c:460:9:DS18B20_Read_Multi	24	static
+../Core/Src/main.c:475:6:DS18B20_Start_Conversion	16	static
+../Core/Src/main.c:482:7:DS18B20_Read_Result	24	static
+../Core/Src/main.c:496:6:Sync_RTC_From_USB	120	static
+../Core/Src/main.c:536:6:Simpan_Ke_SD	16	static
+../Core/Src/main.c:552:6:Error_Handler	4	static,ignoring_inline_asm

@@ -1,0 +1,16 @@
+../Core/Src/main.c:87:5:main	3
+../Core/Src/main.c:184:6:SystemClock_Config	3
+../Core/Src/main.c:231:13:MX_RTC_Init	5
+../Core/Src/main.c:311:13:MX_SDIO_SD_Init	1
+../Core/Src/main.c:339:13:MX_TIM1_Init	4
+../Core/Src/main.c:385:13:MX_GPIO_Init	1
+../Core/Src/main.c:416:6:delay_us	2
+../Core/Src/main.c:422:6:Set_Pin_Output	1
+../Core/Src/main.c:432:9:DS18B20_Start_Multi	2
+../Core/Src/main.c:444:6:DS18B20_Write_Multi	3
+../Core/Src/main.c:460:9:DS18B20_Read_Multi	3
+../Core/Src/main.c:475:6:DS18B20_Start_Conversion	2
+../Core/Src/main.c:482:7:DS18B20_Read_Result	2
+../Core/Src/main.c:496:6:Sync_RTC_From_USB	3
+../Core/Src/main.c:536:6:Simpan_Ke_SD	3
+../Core/Src/main.c:552:6:Error_Handler	1
